@@ -1,0 +1,78 @@
+/* ===============================
+   BASE
+================================ */
+body {
+  background-color: rgb(235, 235, 229);
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.head {
+  display: flex;
+  gap: 20px;
+  padding: 15px 25px;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f6d87;
+}
+
+/* React Router Links */
+.head a {
+  width: 80px;
+  padding: 8px 0;
+  text-align: center;
+  background-color: blue;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.head a:hover {
+  background-color: darkblue;
+}
+
+/* ===============================
+   TEXT
+================================ */
+.page-text {
+  background-color: blue;
+  color: aliceblue;
+  font-size: 22px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+/* ===============================
+   GLASS BUTTON
+================================ */
+.glass-btn {
+  padding: 14px 40px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.glass-btn:hover {
+  box-shadow: 0 12px 40px rgba(31, 38, 135, 0.6);
+}
+
+/* Click */
+.glass-btn:active {
+  transform: scale(1.05);
+}
